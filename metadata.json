@@ -1,0 +1,8 @@
+{
+  "name": "Sử Ca AI - Trải nghiệm Lịch sử Tương tác",
+  "description": "Một nền tảng học lịch sử độc đáo nơi học sinh tham gia vào các sự kiện lịch sử dưới dạng nhập vai (RPG), cùng AI sáng tác 'Sử Ca' dựa trên lựa chọn của mình, kết hợp hình ảnh AI và âm thanh sống động.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
